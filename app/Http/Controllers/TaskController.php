@@ -14,7 +14,7 @@ class TaskController extends Controller
 
 
     public function show($id){
-        $tasks = Task::find($id);
+        $tasks = Task::findOrFail($id);
         return view('show', ['task' => $tasks]);
     }
     //
